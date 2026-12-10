@@ -1,6 +1,6 @@
 ![Version 5](https://github.com/user-attachments/assets/d8f80838-066b-4bbf-bd58-bc469ca99ed2)
 
-# Welcome to my world! 📜📔☁️
+# Welcome to my world! 🌌🦢☁️
 
 ✧˖° Hello there! I'm **Alexandra Tsimentarova**, a passionate frontend developer and design enthusiast from Plovdiv, Bulgaria. I'm currently in my final year of studying **Informatics** at the University of Plovdiv *"Paisii Hilendarski"* and have successfully earned my JavaScript Developer qualification from *Software University* (SoftUni).
 
