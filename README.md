@@ -1,4 +1,4 @@
-![Version 5](https://github.com/AllexandraWEB/AllexandraWEB/assets/132084537/dd7d790c-b7d2-45c2-a717-cb937d6230e0)
+![Version 5](https://github.com/user-attachments/assets/d8f80838-066b-4bbf-bd58-bc469ca99ed2)
 
 # Welcome to my world! 📜📔☁️
 
