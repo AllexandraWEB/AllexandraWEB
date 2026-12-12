@@ -1,4 +1,4 @@
-![Version 5](https://github.com/user-attachments/assets/d8f80838-066b-4bbf-bd58-bc469ca99ed2)
+![Version 5](https://github.com/user-attachments/assets/6a7d8fd3-a7b2-42b3-8d17-a1746fe63103)
 
 # Welcome to my world! 🌌🦢☁️
 
